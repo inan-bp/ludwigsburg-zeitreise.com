@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mömpelgardstraße 18, Ludwigsburg</title>
+<style>
+/*FONTS*/
+:root{--ink:#16181b;--mut:#66645f;--line:rgba(20,24,30,.09);--acc:#0f6e74;--err:#b5402f;--bg:#f6f2ea;--draw:#b9ae9b}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.brand{position:absolute;z-index:2;left:22px;top:18px;font-weight:600;font-size:15px;letter-spacing:.02em;background:rgba(255,253,248,.85);padding:8px 12px;border-radius:8px;border:1px solid var(--line)}
+main{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:84px 20px 32px;text-align:center}
+h1{font-weight:600;letter-spacing:-.01em;font-size:clamp(31px,4.4vw,56px);line-height:1.04;margin:0;color:#24211d;text-wrap:balance}
+.sub{margin:12px 0 30px;font-size:15px;color:#3b3833}
+form{width:min(380px,100%);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 44px -28px rgba(20,24,30,.45);text-align:left}
+label{display:block;font-size:13.5px;font-weight:600;margin:0 0 8px}
+.field{position:relative}
+input{width:100%;height:46px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid rgba(20,24,30,.2);border-radius:10px;padding:0 92px 0 13px}
+input:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+input[aria-invalid=true]{border-color:var(--err)}
+button{font:inherit;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.eye{position:absolute;right:5px;top:5px;height:36px;padding:0 10px;border-radius:7px;background:transparent;font-size:13px;color:var(--mut)}
+.eye:hover{background:rgba(20,24,30,.05);color:var(--ink)}
+.go{width:100%;height:46px;margin-top:10px;border-radius:10px;background:var(--acc);color:#fff;font-size:15px;font-weight:600;transition:background .15s}
+.go:hover{background:#0b5a5f}
+.go:disabled{opacity:.7;cursor:progress}
+#msg{min-height:20px;margin:10px 0 0;font-size:13.5px;line-height:1.45;color:var(--mut)}
+#msg.err{color:var(--err)}
+.house{display:block;flex:none;width:100%;height:clamp(150px,30vh,290px);color:var(--draw)}
+body.wait main{visibility:hidden}
+@media(max-width:640px){.brand{left:12px;top:12px;font-size:13px;padding:6px 10px}.sub{font-size:14px;margin-bottom:24px}.house{height:150px}}
+@media(max-height:560px){.house{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">Mömpelgardstraße 18</div>
+  <main>
+    <h1>Ein Haus am Schlossgarten</h1>
+    <p class="sub">Diese Seite ist passwortgeschützt.</p>
+    <form id="f" novalidate>
+      <label for="pw">Passwort</label>
+      <div class="field">
+        <input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="msg" autofocus>
+        <button class="eye" id="eye" type="button" aria-pressed="false">Anzeigen</button>
+      </div>
+      <button class="go" id="go" type="submit">Haus betreten</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <!-- Straßenansicht als Strichzeichnung -->
+  <svg class="house" viewBox="0 0 1200 290" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+    <defs>
+      <g id="w"><path d="M-15 0h30v54h-30zM0 0v54M-15 18h30M-15 36h30M-20 58h40M-31 0h12v54h-12zM19 0h12v54h-12z"/></g>
+      <g id="d"><path d="M-17 48V10L0-4 17 10v38zM-21 12L0-6 21 12M-10 16h20v32h-20zM0 16v32M-10 32h20"/></g>
+    </defs>
+    <path d="M-2000 278H3200"/>
+    <path d="M330 278V160H870V278M330 262H870M318 160H882M318 153H882M318 160V153M882 160V153"/>
+    <path d="M326 153L372 78H828L874 153M364 78H836M364 72H836M364 78V72M836 78V72M372 72L520 14H680L828 72"/>
+    <path d="M470 34V4H494V24M466 4H498M706 24V4H730V34M702 4H734"/>
+    <use href="#d" x="430" y="96"/><use href="#d" x="515" y="96"/><use href="#d" x="685" y="96"/><use href="#d" x="770" y="96"/>
+    <use href="#w" x="385" y="184"/><use href="#w" x="470" y="184"/><use href="#w" x="730" y="184"/><use href="#w" x="815" y="184"/>
+    <path d="M578 254V196a22 22 0 0 1 44 0V254M578 196H622M600 174V254M570 254H630V262H638V270H646V278M570 254V262H562V270H554V278"/>
+    <path d="M150 278V222M150 236l-14-14M150 230l12-12M150 226a44 44 0 1 1 1 0M250 278V240M250 242a28 28 0 1 1 1 0M960 278V240M960 242a28 28 0 1 1 1 0M1060 278V222M1060 236l14-14M1060 230l-12-12M1060 226a44 44 0 1 1 1 0"/>
+  </svg>
+</div>
+<noscript><p style="padding:20px;text-align:center">Zum Öffnen dieser Seite wird JavaScript benötigt.</p></noscript>
+<script>
+(() => {
+  // Web Crypto gibt es nur über HTTPS
+  if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    location.replace('https:' + location.href.slice(5)); return;
+  }
+  const ITER = /*ITER*/0, STORE = 'zeitreise-key';
+  const $ = id => document.getElementById(id), f = $('f'), pw = $('pw'), go = $('go'), msg = $('msg'), eye = $('eye');
+  const say = (t, err) => { msg.textContent = t; msg.className = err ? 'err' : ''; pw.setAttribute('aria-invalid', !!err); };
+
+  // Dateiformat: 16 Byte Salt, 12 Byte IV, AES-256-GCM-Daten
+  const load = async url => {
+    const r = await fetch(url, { cache: 'no-cache' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return new Uint8Array(await r.arrayBuffer());
+  };
+  let content;
+  const getContent = () => content ||= load('content.enc').catch(e => { content = null; throw e; });
+  getContent().catch(() => {}); // schon während der Eingabe laden
+
+  const importKey = raw => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const decrypt = (key, d) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: d.subarray(16, 28) }, key, d.subarray(28));
+  const derive = async (text, salt) => {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(text.normalize('NFC')), 'PBKDF2', false, ['deriveBits']);
+    return new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: ITER }, base, 256));
+  };
+
+  const open = async (key, data) => {
+    const zipped = await decrypt(key, data); // wirft bei falschem Passwort
+    const html = await new Response(new Blob([zipped]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    return () => {
+      document.open(); document.write(html); document.close();
+      film(key);
+      if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    };
+  };
+
+  // Das Video wird erst geladen, wenn man in seine Nähe scrollt
+  const film = key => {
+    const v = document.getElementById('film');
+    if (!v) return;
+    const io = new IntersectionObserver(async es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      io.disconnect();
+      try {
+        v.src = URL.createObjectURL(new Blob([await decrypt(key, await load('film.enc'))], { type: 'video/mp4' }));
+        const r = v.getBoundingClientRect();
+        if (r.top < innerHeight * .6 && r.bottom > innerHeight * .4) v.play().catch(() => {});
+      } catch (e) { console.error('Film konnte nicht geladen werden', e); }
+    }, { rootMargin: '1200px 0px' });
+    io.observe(v);
+  };
+
+  const store = { get: () => { try { return sessionStorage.getItem(STORE); } catch { return null; } },
+    set: v => { try { v ? sessionStorage.setItem(STORE, v) : sessionStorage.removeItem(STORE); } catch {} } };
+
+  eye.onclick = () => {
+    const show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    eye.textContent = show ? 'Verbergen' : 'Anzeigen';
+    eye.setAttribute('aria-pressed', show); pw.focus();
+  };
+  pw.oninput = () => say('');
+
+  f.onsubmit = async ev => {
+    ev.preventDefault();
+    const text = pw.value.trim();
+    if (!text) { say('Bitte das Passwort eingeben.', true); pw.focus(); return; }
+    go.disabled = true; say('Wird geöffnet …');
+    let data;
+    try { data = await getContent(); }
+    catch { go.disabled = false; say('Die Seite konnte nicht geladen werden. Bitte Verbindung prüfen und erneut versuchen.', true); return; }
+    let show;
+    try {
+      const raw = await derive(text, data.subarray(0, 16));
+      show = await open(await importKey(raw), data);
+      store.set(btoa(String.fromCharCode(...raw)));
+    } catch (e) {
+      go.disabled = false;
+      say(e.name === 'OperationError' ? 'Das Passwort ist nicht richtig.' : 'Dieser Browser kann die Seite nicht öffnen. Bitte einen aktuellen Browser verwenden.', true);
+      pw.focus(); pw.select(); return;
+    }
+    show();
+  };
+
+  // Im selben Tab nach dem Neuladen nicht erneut fragen
+  const saved = store.get();
+  if (saved) (async () => {
+    document.body.classList.add('wait');
+    try {
+      const key = await importKey(Uint8Array.from(atob(saved), c => c.charCodeAt(0)));
+      (await open(key, await getContent()))();
+    } catch (e) {
+      if (e.name === 'OperationError') store.set(null);
+      document.body.classList.remove('wait'); pw.focus();
+    }
+  })();
+})();
+</script>
+</body>
+</html>

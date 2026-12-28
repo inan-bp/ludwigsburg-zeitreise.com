@@ -1,0 +1,3 @@
+# Unverschlüsselte Quellen und Passwort: niemals committen (Repo ist öffentlich)
+/src/
+/.site-password
